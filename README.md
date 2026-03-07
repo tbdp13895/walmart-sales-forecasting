@@ -204,6 +204,12 @@ The Power BI dashboard allows users to explore:
 * Holiday vs non-holiday sales
 * Actual vs predicted sales
 
+## 📊 Interactive Dashboard
+
+Click below to explore the interactive report:
+
+➡️ **[View Power BI Dashboard](https://app.powerbi.com/links/QStJ7LapfL?ctid=c986676f-9b39-4d08-b4f8-a668e0e8c6a5&pbi_source=linkShare)**
+
 ---
 
 # Repository Structure
